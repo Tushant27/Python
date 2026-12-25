@@ -2,14 +2,34 @@ fruits = ["apple", "banana", "cherry"]
 for x in fruits:
   print(x)
 
-for x in fruits:                              //It will print "apple" and a
-  print(x)                                                                p
-  for i in x:                                                             p
-    print(i)                                                              l
-                                                                          e
+for x in fruits:                             
+  print(x)                                                                
+  for i in x:                                                             
+    print(i)                                                              
+                                                                          
 
-for i in range(1,101):                         // it will print 1 to 100 (ramge n-1)
+for i in range(1,101):                         
     print(i)
+
+# fruits = ["apple", "banana", "cherry"]
+
+# for x in fruits:
+#   print(x)
+#   for i in x:
+#     print(i)
+
+
+
+# for i in range(1,101):
+#     print(i)
+
+# x=1
+
+# while (x<11):
+#    print("yo")
+#    break
+
+
 
 
 
@@ -28,5 +48,9 @@ while(processed_records!=10):
       processed_records=processed_records + 1
       print("Processing record : ",processed_records)
 
+
 print("All records processed successfully!")      
-Yo
+
+
+print("All records processed successfully!")      
+

@@ -1,9 +1,10 @@
-name= "Tushant"
-experience = 4
-salary = 45000.50
-is_learning_data_engineering = True
+employee_name = "Rahul123"
 
-print(type(name))
-print(type(experience))
-print(type(salary))
-print(type(is_learning_data_engineering))
+employee_name = employee_name.strip()
+
+print(employee_name)
+
+if (employee_name.isalpha() == True) :
+    print("Invalid Employee Name")
+else:
+    print("Valid Employee Name")

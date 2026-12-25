@@ -28,9 +28,10 @@ print(demo_var.isnumeric())       #True
 
 demo_var = "10abc"
 
+
 print(demo_var.isalnum()) 
 
-------------------------------------------------------------
+
 
 
 
@@ -44,3 +45,6 @@ if (employee_name.isalpha() == True) :
     print("Invalid Employee Name")
 else:
     print("Valid Employee Name")
+
+print(demo_var.isalnum())          #True
+
